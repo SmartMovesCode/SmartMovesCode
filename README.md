@@ -1,6 +1,6 @@
 # SmartMovesCode | Rajashree
 
-The role of the Product Manager has evolved from coordinator to **Builder**. As a Technical Product Manager and AI Product Builder, I operate at the intersection of business strategy and core execution—leveraging deep tech experience and terminal-first AI agents (`Claude Code`) to rapidly scope, build, and deploy 0-to-1 products.
+AI Product Builder, I operate at the intersection of business strategy and core execution—leveraging deep tech experience and terminal-first AI agents (`Claude Code`) to rapidly scope, build, and deploy 0-to-1 products.
 
 ---
 
